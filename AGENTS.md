@@ -16,7 +16,7 @@ dotnet build --no-restore
 dotnet test --no-build --verbosity normal
 ```
 
-All four commands must pass cleanly before submitting changes. CI runs on Ubuntu with .NET 10.0.
+All four commands must pass cleanly before submitting changes. CI runs on Ubuntu with .NET 11.0.
 `dotnet tool restore` is not optional on a fresh clone: csharpier, dotnet-coverage, reportgenerator
 and Stryker are pinned in the tool manifest, and every other command in this file fails without it.
 

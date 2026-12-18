@@ -6,7 +6,7 @@ Multilingual with support for 5-minute and 1-minute resolutions.
 Uses and includes a multilingual implementation of a word clock algorithm that converts a timestamp to its text
 representation and then to a bit-mask for an LED grid.
 
-Targets .NET 10.
+Targets .NET 11.
 Uses Avalonia to allow cross-platform use (tested on Windows and Raspberry Pi).
 
 This repo builds on previous work from the repos below but with significant enhancements and additions:
